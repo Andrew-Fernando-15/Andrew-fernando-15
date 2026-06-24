@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am an engineering student<br>I am currently working on 2 real life problems, and how to make them free to use<br>I have made some interesting project, which has live links<br>Fell free to check it out<br>
+I am an engineering student<br>I am currently working on 2 real life problems, and how to make them free to use<br>I have made some interesting project, which has live links<br>Fell free to check it out<br>
 
 
 ## 🌐 Socials:
