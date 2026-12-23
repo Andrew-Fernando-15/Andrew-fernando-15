@@ -1,3 +1,24 @@
+<h1 align="center">👋 Hi, I'm Andrew Fernando</h1>
+
+<h3 align="center">Computer Engineering Student | Developer | Tech Enthusiast</h3>
+
+<p align="center">
+  🚀 <b>Before exploring my repositories, take a moment to visit my portfolio!</b>
+  <br><br>
+  My portfolio, <b>Fernando-OS</b>, is a unique interactive experience inspired by Windows 11 and Windows XP.
+  <br>
+  It's not just a portfolio website — it's a creative way to explore my work, projects, and journey as a developer.
+  <br><br>
+  👇 Give it a try and explore it yourself!
+  <br>
+  <a href="https://github.com/Andrew-Fernando-15/Fernando-OS">
+    <b>🌐 Explore My Portfolio — Fernando-OS</b>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Exploring+Technology;Learning+%26+Creating+Every+Day" />
+</p>
 
 <div align="center">
 
