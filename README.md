@@ -1,24 +1,3 @@
-<h1 align="center">👋 Hi, I'm Andrew Fernando</h1>
-
-<h3 align="center">Computer Engineering Student | Developer | Tech Enthusiast</h3>
-
-<p align="center">
-  🚀 <b>Before exploring my repositories, take a moment to visit my portfolio!</b>
-  <br><br>
-  My portfolio, <b>Fernando-OS</b>, is a unique interactive experience inspired by Windows 11 and Windows XP.
-  <br>
-  It's not just a portfolio website — it's a creative way to explore my work, projects, and journey as a developer.
-  <br><br>
-  👇 Give it a try and explore it yourself!
-  <br>
-  <a href="https://github.com/Andrew-Fernando-15/Fernando-OS">
-    <b>🌐 Explore My Portfolio — Fernando-OS</b>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Exploring+Technology;Learning+%26+Creating+Every+Day" />
-</p>
 
 <div align="center">
 
@@ -26,15 +5,30 @@
 
 ### Computer Engineering Student | Developer | Tech Enthusiast
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=550&lines=Computer+Engineering+Student;Building+Projects+That+Solve+Problems;Exploring+Cybersecurity+%26+Cloud+Security;Learning+Data+Science+with+Python)](https://git.io/typing-svg)
+<br>
 
-I enjoy building applications, experimenting with new technologies, and turning ideas into working projects. Currently exploring software development, data science, cybersecurity, and cloud technologies.
+### 🚀 Before exploring my repositories, check out my portfolio!
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Andrew-Fernando-15&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Andrew-Fernando-15?label=Followers&style=flat&color=0e75b6" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/Andrew-Fernando-15?affiliations=OWNER&style=flat&color=0e75b6" alt="GitHub Stars"/>
-</p>
+My portfolio, **Fernando-OS**, is a unique interactive experience inspired by Mac OS[Monterey] and Windows XP[Luna].
+
+It's more than just a traditional portfolio website. Explore a desktop-like environment, discover my projects, and experience a creative way of presenting my work.
+
+**Don't just read about it — explore it yourself!**
+
+### 🌐 [Explore My Live Portfolio](https://andrewfernando.pages.dev/)
+
+[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit_My_Portfolio-blue?style=for-the-badge)](https://andrewfernando.pages.dev/)
+[![Source Code](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Andrew-Fernando-15/Fernando-OS)
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Exploring+Technology;Learning+%26+Creating+Every+Day" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Andrew-Fernando-15&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/Andrew-Fernando-15?label=Followers&style=flat&color=0e75b6" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/Andrew-Fernando-15?affiliations=OWNER&style=flat&color=0e75b6" alt="GitHub Stars"/>
 
 </div>
 
@@ -55,7 +49,7 @@ I enjoy building applications, experimenting with new technologies, and turning 
 ## ⭐ Featured Projects
 
 | Project | Description | Focus |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | [Fernando-OS](https://github.com/Andrew-Fernando-15/Fernando-OS) | An interactive portfolio website inspired by desktop operating systems, featuring Windows 11 and Windows XP experiences. | Web Development |
 | [FamTree](https://github.com/Andrew-Fernando-15/FamTree) | A digital family tree platform designed to preserve family connections and heritage. | Flutter, Supabase |
 | [ChainGuard](https://github.com/Andrew-Fernando-15/Chainguard) | Blockchain-based digital evidence management with verification and chain-of-custody tracking. | Blockchain, React |
@@ -144,13 +138,17 @@ I enjoy building applications, experimenting with new technologies, and turning 
 
 I'm always interested in learning, collaborating, experimenting with ideas, and building interesting projects.
 
+<br>
+
 <a href="https://github.com/Andrew-Fernando-15">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-</div>
+<a href="https://andrewfernando.pages.dev/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
 
-<div align="center">
+<br><br>
 
 <sub>Thanks for visiting my profile! Keep learning, keep building. ✨</sub>
 
